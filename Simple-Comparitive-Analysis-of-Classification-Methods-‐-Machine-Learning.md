@@ -9,4 +9,5 @@ The classification methods being observed are:
 * Decision Tree 
 * Random Forest
 
-Language used: Python
+Language used: Python (Scikit Library)
+
