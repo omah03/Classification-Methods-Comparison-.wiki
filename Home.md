@@ -10,3 +10,5 @@ The classification methods being observed are:
 * Naive Bayes
 * Decision Tree 
 * Random Forest
+
+Language used: Python
